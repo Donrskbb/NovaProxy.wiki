@@ -1,0 +1,1 @@
+Thank you for exploring **NOVA Proxy**! If you have any questions or suggestions, feel free to reach out or contribute to the project. Check out the [main repository](https://github.com/Donrskbb/nova-proxy) for the latest updates and resources. Happy coding! 🚀
